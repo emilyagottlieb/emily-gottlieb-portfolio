@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://www.emilygottlieb.com/td-synnex.html">
+<meta property="og:url" content="https://www.emilygottlieb.com/td-synnex.html">
+<title>TD SYNNEX Integration and AI System Design | Emily Gottlieb, Product Designer</title>
+<meta name="description" content="Case study: simplifying enterprise system access for TD SYNNEX through a unified integration architecture and AI interface layer.">
+<meta name="author" content="Emily Gottlieb">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#C7D8D9">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Emily Gottlieb">
+<meta property="og:title" content="TD SYNNEX Integration and AI System Design | Emily Gottlieb, Product Designer">
+<meta property="og:description" content="Case study: simplifying enterprise system access for TD SYNNEX through a unified integration architecture and AI interface layer.">
+<meta property="og:image" content="https://www.emilygottlieb.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Emily Gottlieb portfolio: Simplifying complicated processes through design.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TD SYNNEX Integration and AI System Design | Emily Gottlieb, Product Designer">
+<meta name="twitter:description" content="Case study: simplifying enterprise system access for TD SYNNEX through a unified integration architecture and AI interface layer.">
+<meta name="twitter:image" content="https://www.emilygottlieb.com/og-image.jpg">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="case-study.css">
+<script src="site.js"></script>
+<script src="./dc-runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght,SOFT@9..144,400..600,100&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+@media (max-width:820px){
+  section[aria-labelledby="results-title"] .split{gap:24px !important}
+  section[aria-labelledby="results-title"] .split > p{padding-top:0 !important}
+}
+</style>
+</helmet>
+<div class="pg-wrap" style="font-family: 'DM Sans', system-ui, sans-serif; color: #304345; width: 100%; overflow-x: clip">
+
+<!-- ============ NAV (behaviour in site.js) ============ -->
+<div aria-hidden="true" style="height: 92px"></div>
+<header class="site-nav {{menuCls}}" style="position: fixed; top: 0; left: 0; right: 0; z-index: 60; background: {{navBg}}; box-shadow: {{navShadow}}">
+<nav aria-label="Main" style="max-width: 1400px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<a href="/" aria-label="Emily Gottlieb, home" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none"><img src="assets/786aa02ede58df040e37c525d3a37194.png" alt="Emily Gottlieb" style="display: block; height: 32px; width: auto"></a>
+<div style="display: flex; align-items: center; gap: 36px">
+<div class="navlinks" style="display: flex; gap: 36px; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase">
+<a class="navlink" href="/">Home</a>
+<a class="navlink" href="/" onClick="{{goWork}}">Work</a>
+<a class="navlink" href="/" onClick="{{goAbout}}">About</a>
+<a class="navlink" href="/" onClick="{{goServices}}">Services</a>
+</div>
+<a href="/" onClick="{{goContact}}" class="pill" style="background: #8D3C1C; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Contact</a>
+<button type="button" class="burger" aria-label="{{menuLabel}}" aria-expanded="{{menuOpen}}" onClick="{{toggleMenu}}"><span aria-hidden="true"></span></button>
+</div>
+</nav>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section aria-labelledby="p-title" style="max-width: 1400px; margin: 0 auto; padding: 48px 40px 0; box-sizing: border-box">
+<p style="margin: 0 0 28px; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>TD SYNNEX - Digital Bridge</p>
+<h1 id="p-title" class="p-title" style="margin: 0; display: inline-block; white-space: nowrap; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: min(74px, calc((100vw - 120px) / 17)); line-height: 1; letter-spacing: -0.02em; color: #304345">Integration and AI System Design</h1>
+<p class="p-sub" style="margin: 36px 0 0; width: fit-content; max-width: 100%; white-space: nowrap; font-size: 20px; line-height: 1.6; color: #304345">Simplifying enterprise system access through a unified integration architecture and AI interface layer.</p>
+
+<div class="rv p-hero" style="margin-top: -20px">
+<button type="button" class="zoom" onClick="{{zoom.hero}}" aria-label="Enlarge image: TD SYNNEX AI Agent Bridge shown on a laptop"><img src="assets/96c54f396b948f41009df7490199f7a6.png" alt="TD SYNNEX AI Agent Bridge shown on a laptop" style="display: block; width: 100%; height: auto"></button>
+</div>
+
+<dl class="meta" style="margin: 56px 0 0; padding: 28px 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; border-top: 1px solid rgba(48,67,69,.16); border-bottom: 1px solid rgba(48,67,69,.16)">
+<div style="display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C">Design Roles</dt><dd style="margin: 0; font-size: 20px; line-height: 1.4; color: #304345">Product Designer<br>UI Designer</dd></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C">Deliverables</dt><dd style="margin: 0; font-size: 20px; line-height: 1.4; color: #304345">User Research<br>System Mapping<br>User Flows<br>Integration Architecture<br>AI Agent Flows<br>UI Design</dd></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C">Tools</dt><dd style="margin: 0; font-size: 20px; line-height: 1.4; color: #304345">Adobe XD<br>Figma</dd></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><dt style="font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C">Timeline</dt><dd style="margin: 0; font-size: 20px; line-height: 1.4; color: #304345">15 months</dd></div>
+</dl>
+
+</section>
+
+<!-- ============ PROCESS: text stays on the left while the research images scroll on the right ============ -->
+<section aria-labelledby="process-title" style="max-width: 1400px; margin: 0 auto; padding: 96px 40px 0; box-sizing: border-box">
+<div class="cs-row" style="display: flex; align-items: flex-start; gap: 72px">
+<div class="cs-left" style="flex: 1 1 0; min-width: 0; position: sticky; top: 120px">
+<p style="margin: 0 0 28px; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>Process</p>
+<h2 id="process-title" style="margin: 0; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: 56px; line-height: 1.08; letter-spacing: -0.015em; color: #304345">User Research and System Mapping</h2>
+<p style="margin: 28px 0 0; font-size: 20px; line-height: 1.6; color: #304345">I started by understanding how partners interact with multiple enterprise tools and where breakdowns occurred across integration, configuration, and data synchronization workflows. Working closely with product and engineering teams, I mapped integration behaviors across systems to identify key patterns and friction points. These insights informed how the system should structure integration management from setup to monitoring. I then iterated with stakeholders to refine the experience and ensure it aligned with technical and business requirements. Later in the process, we explored adding AI agents as an intelligent layer on top of the integrations to simplify how users interact with system data.</p>
+</div>
+<div class="cs-right" style="flex: 0 0 56%; min-width: 0; display: flex; flex-direction: column; gap: 56px">
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.pain}}" aria-label="Enlarge image: Key pain points of the current TD SYNNEX integration: direct API interaction, limited compatibility, self-service setup and a complex integration experience"><img src="assets/0d265cf08c66dd6b80a2db95f79758da.webp" alt="Key pain points of the current TD SYNNEX integration: direct API interaction, limited compatibility, self-service setup and a complex integration experience" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.flow}}" aria-label="Enlarge image: User flow: high-level quote and order flow between ConnectWise and TD SYNNEX"><img src="assets/d7d998da824dbd91d0034fb0ee32aab8.webp" alt="User flow: high-level quote and order flow between ConnectWise and TD SYNNEX" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.arch}}" aria-label="Enlarge image: Integration architecture: Digital Bridge branching into Knowledge, Connector and Developer Bridge"><img src="assets/74ae8549f5cc1a72d6089f73344048ed.webp" alt="Integration architecture: Digital Bridge branching into Knowledge, Connector and Developer Bridge" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.agent}}" aria-label="Enlarge image: AI agent setup flow: discovery and access, then configuration and activation"><img src="assets/ab6d9138e21642ae43c70bd5668b4d44.webp" alt="AI agent setup flow: discovery and access, then configuration and activation" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+</div>
+</div>
+</section>
+
+<!-- ============ CHALLENGE: same layout ============ -->
+<section aria-labelledby="challenge-title" style="max-width: 1400px; margin: 0 auto; padding: 96px 40px 0; box-sizing: border-box">
+<div class="cs-row" style="display: flex; align-items: flex-start; gap: 72px">
+<div class="cs-left" style="flex: 1 1 0; min-width: 0; position: sticky; top: 120px">
+<p style="margin: 0 0 28px; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>Challenge</p>
+<h2 id="challenge-title" style="margin: 0; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: 56px; line-height: 1.08; letter-spacing: -0.015em; color: #304345">Simplifying enterprise integration experiences</h2>
+<p style="margin: 28px 0 0; font-size: 20px; line-height: 1.6; color: #304345">As the Product Designer on this project, I focused on simplifying a complex integration ecosystem where partners connected multiple enterprise tools and managed large-scale data synchronization. The challenge was making setup, configuration, and monitoring intuitive while meeting enterprise requirements such as scalability, reliability, and security. The goal was to reduce complexity without limiting flexibility, enabling partners to adopt and scale integrations across different tools and workflows. With AI agents introduced into the experience, the challenge was ensuring the system could reliably interpret user intent, connect to multiple enterprise data sources, and return accurate results within the current experience.</p>
+</div>
+<div class="cs-right" style="flex: 0 0 56%; min-width: 0; display: flex; flex-direction: column; gap: 56px">
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.s1}}" aria-label="Enlarge image: Connector Bridge: app listing with all TD SYNNEX apps"><img src="assets/633493aba6195e8f6004c7cc7570fe68.webp" alt="Connector Bridge: app listing with all TD SYNNEX apps" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.s2}}" aria-label="Enlarge image: Company Sync: mapping TD SYNNEX fields to ConnectWise PSA"><img src="assets/255200ae1fa9d66c513bc6f73efe0c76.webp" alt="Company Sync: mapping TD SYNNEX fields to ConnectWise PSA" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.s3}}" aria-label="Enlarge image: Manage Apps: ConnectWise, HubSpot and Microsoft Teams integrations"><img src="assets/580ee5d7e39b7116b982b8bbd9bc3b23.webp" alt="Manage Apps: ConnectWise, HubSpot and Microsoft Teams integrations" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+<div class="rv shot"><button type="button" class="zoom" onClick="{{zoom.s4}}" aria-label="Enlarge image: AI Agent Bridge: selecting and configuring AI agents to automate workflows"><img src="assets/67ec14dca1d4e6bcd6e6f83edd718394.webp" alt="AI Agent Bridge: selecting and configuring AI agents to automate workflows" loading="lazy" style="display: block; width: 100%; height: auto"></button></div>
+</div>
+</div>
+</section>
+
+<!-- ============ FINAL MOCKUP ============ -->
+<section aria-label="Final design" style="max-width: 1400px; margin: 0 auto; padding: 96px 40px 0; box-sizing: border-box">
+<div class="rv">
+<button type="button" class="zoom" onClick="{{zoom.mock}}" aria-label="Enlarge image: TD SYNNEX Digital Bridge pages shown on a laptop"><img src="assets/95ac0c87b24f98dd7b29beae638228fa.webp" alt="TD SYNNEX Digital Bridge pages shown on a laptop" loading="lazy" style="display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto"></button>
+</div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section aria-labelledby="results-title" style="max-width: 1400px; margin: 0 auto; padding: 96px 40px 0; box-sizing: border-box">
+<div class="split rv" style="display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start">
+<div>
+<p style="margin: 0 0 28px; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>Results</p>
+<h2 id="results-title" style="margin: 0; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: 56px; line-height: 1.08; letter-spacing: -0.015em; color: #304345">More structured and scalable integration experience</h2>
+</div>
+<p style="margin: 0; padding-top: 52px; font-size: 20px; line-height: 1.6; color: #304345">My work as a Product Designer on the project helped reduce cognitive load by turning a fragmented integration system into a more structured and understandable workflow. Simplified setup flows improved task efficiency, while modular templates enabled reusable patterns across different tools. Increased activity visibility improved transparency and reduced uncertainty during configuration and monitoring. Additionally, AI agents were introduced to support natural language interactions, allowing users to access system data and complete essential tasks more efficiently without navigating across different sections of the platform. Overall, the experience became more predictable, efficient, and scalable for partners managing complex enterprise integrations.</p>
+</div>
+</section>
+
+<!-- ============ NEXT PROJECT ============ -->
+<section aria-labelledby="next-title" style="max-width: 1400px; margin: 0 auto; padding: 96px 40px 160px; box-sizing: border-box">
+<p style="margin: 0 0 28px; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>Next project</p>
+<a class="next-card rv" href="kisi.html" style="display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: center; text-decoration: none; color: inherit; border-radius: 36px; padding: 48px; background: linear-gradient(160deg, #FFFFFF 0%, #E9EEEE 100%); color: #304345; box-shadow: 0 30px 60px rgba(48,67,69,.14)">
+<span style="display: block; overflow: hidden; border-radius: 20px"><img src="assets/16a3e554ab5dc2aaf1d1fabbc9444f62.png" alt="Isabela Kisi Architecture website on a laptop" style="display: block; width: 100%; height: auto"></span>
+<span style="display: flex; flex-direction: column; gap: 20px">
+<span id="next-title" style="font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: 56px; line-height: 1.08; letter-spacing: -0.015em; color: #304345">Isabela Kisi</span>
+<span style="font-size: 20px; line-height: 1.6; color: #304345">Branding and Website Design</span>
+<span class="next-btn" style="align-self: flex-start; margin-top: 12px; background: #8D3C1C; color: #FFFFFF; padding: 0 22px; min-height: 48px; border-radius: 999px; font-size: 14px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px">View case
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span>
+</span>
+</a>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" style="background: transparent; color: #304345; border-top: 1px solid rgba(48,67,69,.16)">
+<div class="foot-row" style="max-width: 1400px; margin: 0 auto; padding: 32px 40px; box-sizing: border-box; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; font-size: 15px">
+<div style="display: flex; align-items: center; justify-self: start">
+<a href="/" aria-label="Emily Gottlieb, home" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none"><img src="assets/786aa02ede58df040e37c525d3a37194.png" alt="Emily Gottlieb" style="display: block; height: 32px; width: auto"></a>
+</div>
+<span style="justify-self: center; text-align: center">© 2026 Emily Gottlieb</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 20px; justify-self: end">
+<a href="https://www.linkedin.com/in/emilyagottlieb/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px"><img src="assets/545be6250857785c0282f58df144b987.png" alt="" style="display: block; width: 30px; height: 30px; border-radius: 6px"></a>
+<a href="https://www.instagram.com/uxdesignart" target="_blank" rel="noopener" aria-label="Instagram @uxdesignart" class="social" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px"><img src="assets/ab5304951e911143559a4b717d381bac.png" alt="" style="display: block; width: 30px; height: 30px; border-radius: 8px"></a>
+<button type="button" class="copy-email copy-link" onClick="{{copyEmail}}" aria-live="polite">{{copyLabel}}</button>
+</div>
+</div>
+</footer>
+
+<!-- ============ LIGHTBOX: click any case-study image to see it large ============ -->
+<sc-if value="{{lbOpen}}" hint-placeholder-val="{{ false }}">
+<div class="lb" role="dialog" aria-modal="true" aria-label="{{lbAlt}}" onClick="{{lbClose}}">
+<img src="{{lbSrc}}" alt="{{lbAlt}}">
+<button type="button" class="lb-x" aria-label="Close" onClick="{{lbClose}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></button>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props='{"$preview":{"width":1440,"height":8855}}'>
+class Component extends egCaseStudy(DCLogic) {
+  // images that open large on click: key used by onClick="{{zoom.key}}" -> [src, alt]
+  get images() {
+    return {
+      hero: ['assets/96c54f396b948f41009df7490199f7a6.png', 'TD SYNNEX AI Agent Bridge shown on a laptop'],
+      pain: ['assets/0d265cf08c66dd6b80a2db95f79758da.webp', 'Key pain points of the current TD SYNNEX integration: direct API interaction, limited compatibility, self-service setup and a complex integration experience'],
+      flow: ['assets/d7d998da824dbd91d0034fb0ee32aab8.webp', 'User flow: high-level quote and order flow between ConnectWise and TD SYNNEX'],
+      arch: ['assets/74ae8549f5cc1a72d6089f73344048ed.webp', 'Integration architecture: Digital Bridge branching into Knowledge, Connector and Developer Bridge'],
+      agent: ['assets/ab6d9138e21642ae43c70bd5668b4d44.webp', 'AI agent setup flow: discovery and access, then configuration and activation'],
+      s1: ['assets/633493aba6195e8f6004c7cc7570fe68.webp', 'Connector Bridge: app listing with all TD SYNNEX apps'],
+      s2: ['assets/255200ae1fa9d66c513bc6f73efe0c76.webp', 'Company Sync: mapping TD SYNNEX fields to ConnectWise PSA'],
+      s3: ['assets/580ee5d7e39b7116b982b8bbd9bc3b23.webp', 'Manage Apps: ConnectWise, HubSpot and Microsoft Teams integrations'],
+      s4: ['assets/67ec14dca1d4e6bcd6e6f83edd718394.webp', 'AI Agent Bridge: selecting and configuring AI agents to automate workflows'],
+      mock: ['assets/95ac0c87b24f98dd7b29beae638228fa.webp', 'TD SYNNEX Digital Bridge pages shown on a laptop']
+    };
+  }
+}
+</script>
+</body>
+</html>

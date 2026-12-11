@@ -1,0 +1,85 @@
+/* Shared by the four case-study pages (appogee, td-synnex, kisi, wise). Loaded after site.css. */
+
+/* ---------- screenshots ---------- */
+.shot{border-radius:10px;overflow:hidden;isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black)}
+.shot .zoom,.shot img{border-radius:10px}
+
+/* sections rise and settle in as they scroll into view */
+@keyframes rise{from{opacity:0;transform:translateY(70px) scale(.97)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){
+  .rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+}
+@media (prefers-reduced-motion:reduce){.rv{animation:none !important}}
+
+/* ---------- images open large on click ---------- */
+.zoom{display:block;width:100%;padding:0;margin:0;border:0;background:none;cursor:zoom-in;border-radius:inherit;text-align:left}
+.zoom img{transition:transform .65s cubic-bezier(.4,0,.2,1)}
+.zoom:hover img{transform:scale(1.015)}
+.zoom:focus-visible{outline:2px solid #304345;outline-offset:6px}
+
+/* enlarged view: the image is shown big enough to read; scroll to see all of it */
+.lb{position:fixed;inset:0;z-index:100;display:block;overflow:auto;-webkit-overflow-scrolling:touch;padding:80px 32px 48px;box-sizing:border-box;background:rgba(18,32,42,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:lbIn .35s ease both}
+.lb img{display:block;margin:0 auto;width:min(1600px,100%);height:auto;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:lbImg .45s cubic-bezier(.2,.8,.2,1) both}
+.lb-x{position:fixed;z-index:2;top:20px;right:20px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#304345;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.lb-x:hover{background:#FFFFFF}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+@keyframes lbImg{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lb,.lb img{animation:none}}
+
+/* ---------- project facts row ---------- */
+.meta > div{justify-self:center;text-align:left;width:max-content;max-width:100%}
+
+/* ---------- results circles: fill from the bottom once they scroll into view ---------- */
+.stat-pair .stat-ring{max-width:260px;justify-self:center}
+.stat-pair .stat-num{font-size:60px !important}
+.stat-ring::before{content:"";position:absolute;inset:0;z-index:-1;background:#304345;clip-path:circle(0% at 50% 100%);transition:clip-path 1.8s cubic-bezier(.45,0,.25,1)}
+.stat-ink{position:absolute;inset:0;padding:14px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;clip-path:circle(0% at 50% 100%);transition:clip-path 1.8s cubic-bezier(.45,0,.25,1)}
+.stat-pair.on .stat-ring::before,.stat-pair.on .stat-ink{clip-path:circle(51% at 50% 50%)}
+.stat-pair.on .stat-ring:nth-child(2)::before,.stat-pair.on .stat-ring:nth-child(2) .stat-ink{transition-delay:.45s}
+@media (prefers-reduced-motion:reduce){.stat-ring::before,.stat-ink{transition:none}}
+
+/* ---------- next project card ---------- */
+.next-card{transition:transform .65s cubic-bezier(.4,0,.2,1),background-color .65s cubic-bezier(.4,0,.2,1)}
+.next-card:hover{transform:translateY(-4px)}
+.next-card .next-btn{transition:background-color .65s cubic-bezier(.4,0,.2,1)}
+.next-card:hover .next-btn{background-color:#304345 !important}
+.next-card img{transition:transform .9s cubic-bezier(.4,0,.2,1)}
+.next-card:hover img{transform:scale(1.03)}
+
+/* ---------- phones ---------- */
+@media (max-width:820px){
+  /* every section uses the same 16px side margin as the home page */
+  section[aria-labelledby],section[aria-label]{padding-left:16px !important;padding-right:16px !important}
+  section[aria-labelledby="next-title"]{padding-bottom:114px !important}
+
+  .p-title{display:block !important;white-space:normal !important;font-size:min(36px, 9.6vw) !important;line-height:1.08 !important}
+  .p-sub{white-space:normal !important}
+  #process-title,#challenge-title,#results-title{font-size:min(28px, 7.4vw) !important;line-height:1.15 !important}
+  #next-title{font-size:min(28px, 7.4vw) !important}
+  .p-hero{margin-top:28px !important;overflow:visible}
+
+  .meta{grid-template-columns:repeat(2,minmax(0,max-content)) !important;justify-content:space-around !important;column-gap:12px !important}
+  .meta > div{width:auto;justify-self:stretch}
+  .meta dd{font-size:17px !important}
+
+  /* text above, images below, 40px between sections and 24px between images */
+  .cs-row{flex-direction:column !important;gap:40px !important}
+  .cs-left{position:static !important}
+  .cs-right{flex:1 1 auto !important;width:100%;gap:24px !important}
+  .split{grid-template-columns:minmax(0,1fr) !important}
+
+  /* device mockups have empty space around them: let the device itself span the content width */
+  /* (!important: these images set their width inline) */
+  .p-hero .zoom img{width:116% !important;max-width:none !important;margin:0 -8% !important}
+  section[aria-label="Final design"] .zoom img{width:139% !important;max-width:none !important;margin:0 -19.5% !important}
+  .cs-right > .zoom img{width:105.5% !important;max-width:none !important;margin:0 -2.75% !important}
+
+  .stat-pair{grid-template-columns:repeat(2,minmax(0,150px)) !important;justify-content:center !important;gap:16px !important}
+  .stat-pair .stat-num{font-size:36px !important}
+  .stat-pair .stat-ring p:not(.stat-num),.stat-pair .stat-ink span:last-child{font-size:15px !important;margin-top:8px !important}
+
+  .next-card{grid-template-columns:minmax(0,1fr) !important;padding:28px 24px !important;gap:24px !important}
+
+  .lb{display:flex;align-items:center;justify-content:center;overflow:hidden;padding:72px 16px 32px}
+  .lb img{width:100%;border-radius:10px;touch-action:none;transform-origin:0 0;will-change:transform}
+}

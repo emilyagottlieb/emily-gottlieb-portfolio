@@ -1,0 +1,867 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://www.emilygottlieb.com/">
+<meta property="og:url" content="https://www.emilygottlieb.com/">
+<title>Emily Gottlieb | UI/UX and Product Designer</title>
+<meta name="description" content="Emily Gottlieb is a UI/UX and product designer who simplifies complicated processes through design: user research, UX, UI and design systems for websites and digital products.">
+<meta name="author" content="Emily Gottlieb">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#C7D8D9">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emily Gottlieb">
+<meta property="og:title" content="Emily Gottlieb | UI/UX and Product Designer">
+<meta property="og:description" content="Emily Gottlieb is a UI/UX and product designer who simplifies complicated processes through design: user research, UX, UI and design systems for websites and digital products.">
+<meta property="og:image" content="https://www.emilygottlieb.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Emily Gottlieb portfolio: Simplifying complicated processes through design.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Emily Gottlieb | UI/UX and Product Designer">
+<meta name="twitter:description" content="Emily Gottlieb is a UI/UX and product designer who simplifies complicated processes through design: user research, UX, UI and design systems for websites and digital products.">
+<meta name="twitter:image" content="https://www.emilygottlieb.com/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Emily Gottlieb", "jobTitle": "UI/UX and Product Designer", "email": "mailto:emilyagottlieb@gmail.com", "sameAs": ["https://www.linkedin.com/in/emilyagottlieb/", "https://www.instagram.com/uxdesignart"]}</script>
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
+<script src="./dc-runtime.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght,SOFT@9..144,400..600,100&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+/* Home page. Shared styles (background, nav, buttons, footer) are in site.css. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- scroll scenes ----------
+   "live" (desktop): sections are pinned and the script moves the layers as you scroll.
+   "flat" (phones, short screens, reduced motion): everything sits in normal page flow. */
+.scene.live .layer{position:absolute;inset:0}
+.scene.flat .scene-stage{position:relative !important;height:auto !important}
+.scene.flat .layer{position:relative;opacity:1 !important;transform:none !important}
+.scene.flat .layer-hero{min-height:620px}
+.scene.flat .layer-work{padding:190px 40px 110px}
+.scene.flat .track{position:relative !important;top:auto !important;height:auto !important;display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+.scene.flat .gcard{position:relative !important;margin-top:0 !important;transform:none !important;opacity:1 !important;z-index:1 !important}
+
+/* ---------- hero leaf: a slow, uneven breeze; it turns gently around its stem and only ever leans away from the headline ---------- */
+.leaf-shadow{transform-origin:6% 98%;animation:leafSway 17s ease-in-out infinite,leafFlutter 6.3s ease-in-out infinite;image-rendering:high-quality}
+@keyframes leafSway{0%{rotate:0deg}14%{rotate:1.4deg}26%{rotate:.6deg}41%{rotate:2.3deg}55%{rotate:1.1deg}63%{rotate:1.8deg}78%{rotate:.3deg}90%{rotate:.9deg}100%{rotate:0deg}}
+@keyframes leafFlutter{0%,100%{transform:skewX(0deg)}28%{transform:skewX(.7deg)}57%{transform:skewX(-.4deg)}80%{transform:skewX(.3deg)}}
+
+/* ---------- about ---------- */
+.about-links .copy-link{font-size:16px;font-weight:500;letter-spacing:.02em;color:#8D3C1C}
+.about-links .copy-link:hover{color:#304345}
+
+/* ---------- tools marquee ---------- */
+.marquee-track{animation:marquee 38s linear infinite}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ---------- projects ---------- */
+.gcard-media{transition:transform .5s ease}
+.gcard-floor{position:absolute;left:12%;right:12%;bottom:-2%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(20,45,46,.32),rgba(20,45,46,.12) 55%,rgba(20,45,46,0));filter:blur(6px);pointer-events:none}
+.gcard:focus-visible{outline:2px solid #304345;outline-offset:6px;border-radius:12px}
+.gcard:hover .gcard-media,.gcard:focus-visible .gcard-media{transform:scale(1.03)}
+
+/* ---------- testimonials ---------- */
+.tcard{background:linear-gradient(160deg,#FFFFFF 0%,#E9EEEE 100%);border:none;box-shadow:0 30px 60px rgba(48,67,69,.14)}
+.tcar.flat .tcar-stage{position:static !important;height:auto !important;overflow:visible !important;padding:120px 0 0}
+.tcar.flat .tcar-head{position:static !important;margin-bottom:48px}
+.tcar.flat .tcar-track{position:relative !important;top:auto !important;height:auto !important;max-width:1400px;margin:0 auto;padding:0 40px;box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.tcar.flat .tcard{position:relative !important;width:auto !important;margin:56px 0 0 !important;transform:none !important}
+
+/* ---------- contact bubbles ----------
+   hover: a terracotta circle grows up from the bottom edge until it fills the bubble; a white copy of the label
+   is cut to the same circle, so letters turn white exactly where the colour reaches them */
+.bubble{position:absolute;display:block;aspect-ratio:1/1;transform:translate(-50%,-50%);text-decoration:none;border-radius:50%}
+.bubble:focus-visible{outline:3px solid #FFFFFF;outline-offset:4px}
+.bubble-in{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;width:100%;height:100%;box-sizing:border-box;padding:0 12%;border-radius:50%;border:none;background:#304345;color:#FFFFFF;font-family:'Roca Two','Fraunces',Georgia,serif;font-size:max(14px,1.45cqw);font-weight:500;line-height:1.08;text-align:center;text-wrap:balance;animation:float 5.2s ease-in-out infinite;transition:transform .35s cubic-bezier(.34,1.56,.64,1),background .25s ease,color .25s ease,border-color .25s ease}
+.bubble-in.b2{animation-duration:6.1s;animation-delay:-1.4s}
+.bubble-in.b3{animation-duration:4.6s;animation-delay:-2.6s}
+.bubble-in.b4{animation-duration:5.7s;animation-delay:-.8s}
+.bubble-in.b5{animation-duration:6.6s;animation-delay:-3.3s}
+.bubble-in.b6{animation-duration:5s;animation-delay:-2s}
+@keyframes float{0%,100%{translate:0 -7px}50%{translate:0 7px}}
+.bubble-in::before{content:"";position:absolute;inset:0;z-index:-1;background:#8D3C1C;clip-path:circle(0% at 50% 100%);transition:clip-path .8s cubic-bezier(.4,0,.2,1)}
+.bubble-ink{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:inherit;box-sizing:border-box;color:#FFFFFF;text-align:center;text-wrap:balance;pointer-events:none;clip-path:circle(0% at 50% 100%);transition:clip-path .8s cubic-bezier(.4,0,.2,1)}
+.bubble:hover .bubble-in,.bubble:focus-visible .bubble-in{transform:translateY(-2px);box-shadow:0 10px 22px rgba(17,17,17,.18)}
+.bubble:hover .bubble-in::before,.bubble:focus-visible .bubble-in::before,.bubble:hover .bubble-ink,.bubble:focus-visible .bubble-ink{clip-path:circle(51% at 50% 50%)}
+
+@media (prefers-reduced-motion:reduce){
+  .leaf-shadow,.marquee-track,.bubble-in{animation:none}
+  .topic{transition:none !important;opacity:1 !important;transform:none !important}
+}
+
+/* ---------- phones ---------- */
+@media (max-width:820px){
+  /* hero: each line of the headline runs the full width (the script sizes --mf) */
+  .scene.flat .layer-hero{min-height:0 !important;padding:136px 0 0 !important}
+  .layer-hero > div{padding-left:16px !important;padding-right:16px !important}
+  #top .scene-stage{overflow:visible !important}
+  .hero-line{width:100% !important;max-width:100% !important;font-size:40px !important;line-height:.96 !important;text-align:left !important;text-align-last:left !important}
+  .hero-line br{display:none}
+  .hero-line .fit-line{display:block !important;white-space:nowrap !important}
+  .hero-line .ml{display:block;width:fit-content;white-space:nowrap;font-size:var(--mf,44px) !important;line-height:1}
+  .hero-leaf{left:-14vw !important;bottom:auto !important;top:calc(100% - 7.3vw) !important;width:40vw !important;opacity:1 !important}
+  @keyframes leafSway{0%{rotate:0deg}20%{rotate:.9deg}42%{rotate:.35deg}60%{rotate:1.3deg}80%{rotate:.5deg}100%{rotate:0deg}}
+
+  /* about: photo on top, the three topics stacked */
+  #about{padding-top:150px !important}
+  .about-scroll{height:auto !important}
+  .about-sticky{position:static !important;padding-left:16px !important;padding-right:16px !important}
+  .about-row{flex-direction:column}
+  .about-photo{margin-bottom:24px}
+  .topic-stage{height:auto !important}
+  .topic{position:static !important;opacity:1 !important;transform:none !important;margin-bottom:32px}
+  .topic h3,.svc-item h3,.tcard figcaption > span:last-child > span:first-child{font-size:min(28px, 7.4vw) !important;line-height:1.15 !important}
+
+  /* tools: logos sit closer together; the loop runs a little faster so they glide at the same pace */
+  [aria-label="Tools I use"]{margin-top:96px !important;padding-top:28px !important;padding-bottom:28px !important}
+  .marquee-track li{padding-right:56px !important}
+  .marquee-track{animation-duration:25s}
+
+  /* projects: stacked; images as wide as the services images (the laptop art has ~8% empty space on each side) */
+  .scene.flat .layer-work{padding:81px 16px 64px !important}
+  .scene.flat .layer-work > div:first-child{top:32px !important}
+  #work h2{padding-left:16px !important;padding-right:16px !important}
+  .scene.flat .track{gap:4px !important}
+  .scene.flat .gcard{width:116% !important;max-width:none !important;margin:0 -8% !important}
+  .scene.flat .gcard[href*="wise"] .gcard-media{transform:scale(1.084);transform-origin:50% 50%}
+
+  /* services */
+  .svc-row{flex-direction:column !important;gap:56px !important;padding-left:16px !important;padding-right:16px !important}
+  .svc-left{position:static !important}
+  .svc-right{flex:1 1 auto !important;width:100%}
+  .svc-statement{font-size:36px !important}
+
+  /* testimonials */
+  .tcar.flat .tcar-stage{padding-top:72px !important}
+  .tcar.flat .tcar-head{margin-bottom:32px !important}
+  .tcar-track{padding-left:16px !important;padding-right:16px !important}
+  .tcar.flat .tcar-track{row-gap:24px !important}
+  .tcard{width:auto !important;padding:32px 24px 28px !important}
+  .tcar.flat .tcard{margin:0 !important}
+  .tcard figcaption{flex-direction:row !important;align-items:center !important;gap:16px !important}
+  .tphoto{flex:none !important;width:80px !important;height:80px !important;margin-top:0 !important}
+
+  /* contact: a rounded card with a straight heading and the bubbles in two columns */
+  .contact-pull{margin-top:0 !important;padding-top:96px}
+  #contact > div{padding-left:16px !important;padding-right:16px !important}
+  #contact > div:has(> .dome){padding-bottom:96px !important}
+  .dome{width:auto !important;height:auto !important;margin:0 !important;padding:40px 12px;display:flex;flex-wrap:wrap;justify-content:center;gap:28px 20px;background:#B8CED0;border-radius:36px}
+  .dome .orbit,.dome .orbit-title{display:none !important}
+  .dome #contact-title{position:static !important;width:auto !important;height:auto !important;clip:auto !important;clip-path:none !important;overflow:visible !important;white-space:normal !important;margin:8px 20px 28px !important;padding:0 !important;text-align:center;font-family:'Roca Two','Fraunces',Georgia,serif;font-weight:500;font-size:min(38px,9.4vw);line-height:1.1;letter-spacing:-0.01em;color:#304345}
+  .dome #contact-title span:first-child{display:block}
+  .dome .bubble{position:relative !important;left:auto !important;top:auto !important;transform:none !important;width:min(150px, calc((100% - 20px) / 2)) !important;opacity:1 !important;visibility:visible !important}
+  .dome .bubble-in{font-size:20px !important;line-height:1.15}
+}
+</style>
+</helmet>
+
+<div class="pg-wrap" style="font-family: 'DM Sans', system-ui, sans-serif; color: #304345; background: transparent; width: 100%; overflow-x: clip" data-canvas-width="1440" data-canvas-height="3970" data-document-role="page" data-label="Home — 3D relief map with roller">
+
+<!-- ============ NAV (behaviour in site.js) ============ -->
+<header class="site-nav {{menuCls}}" style="position: fixed; top: 0; left: 0; right: 0; z-index: 60; background: {{navBg}}; box-shadow: {{navShadow}}">
+<nav aria-label="Main" style="max-width: 1400px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<a href="#top" aria-label="Emily Gottlieb, home" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none"><img src="assets/786aa02ede58df040e37c525d3a37194.png" alt="Emily Gottlieb" style="display: block; height: 32px; width: auto"></a>
+<div style="display: flex; align-items: center; gap: 36px">
+<div class="navlinks" style="display: flex; gap: 36px; font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase">
+<a class="navlink" href="#top" onClick="{{goTop}}">Home</a>
+<a class="navlink" href="#work" onClick="{{goWork}}">Work</a>
+<a class="navlink" href="#about" onClick="{{goAbout}}">About</a>
+<a class="navlink" href="#services" onClick="{{goServices}}">Services</a>
+</div>
+<a href="#contact" onClick="{{goContact}}" class="pill" style="background: #8D3C1C; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-size: 14px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Contact</a>
+<button type="button" class="burger" aria-label="{{menuLabel}}" aria-expanded="{{menuOpen}}" onClick="{{toggleMenu}}"><span aria-hidden="true"></span></button>
+</div>
+</nav>
+</header>
+
+<!-- ============ HERO SCENE: the sentence grows and drifts down as you scroll ============ -->
+<section id="top" class="scene {{sceneCls}}" ref="{{setScene}}" aria-label="Introduction" style="position: relative; background: transparent; height: {{sceneH}}">
+<div class="scene-stage" style="position: sticky; top: 0; height: {{stageH}}; overflow: hidden; background: transparent">
+<div class="hero-leaf" aria-hidden="true" style="position: absolute; left: -7vw; bottom: -22vh; width: min(27vw, 500px); pointer-events: none; opacity: {{heroOp}}; z-index: 0"><img class="leaf-shadow" src="assets/9f956500f607b640fd286497872bc41c.png" alt="" style="display: block; width: 100%; height: auto; mix-blend-mode: multiply; opacity: .34"></div>
+
+<!-- the sentence: drifts down and away as the page scrolls -->
+<div class="layer layer-hero" style="display: flex; align-items: center; padding: 120px 0 80px; box-sizing: border-box; opacity: {{heroOp}}; transform: translate3d(0, {{heroY}}px, 0) scale({{heroS}}); transform-origin: 50% 50%">
+
+<div style="position: relative; width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
+<h1 class="hero-line" ref="{{setHero}}" style="position: relative; z-index: 1; margin: 0 0 0 {{headML}}px; width: {{headW}}px; text-align: justify; text-align-last: justify; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: {{headBig}}px; line-height: 1.04; letter-spacing: -0.015em; color: #304345"><span class="fit-line" ref="{{setL1}}" style="display: inline-block; white-space: nowrap"><span class="ml" style="--mf: {{mf0}}">Simplifying</span> <span class="ml" style="--mf: {{mf1}}">complicated</span></span><br><span class="fit-line" ref="{{setL2}}" style="display: inline-block; white-space: nowrap"><span class="ml" style="--mf: {{mf2}}">processes</span> <span class="ml" style="--mf: {{mf3}}">through <span ref="{{setDw}}">design</span>.</span></span></h1>
+<!-- hand-painted underline under "design", drawn in by startBrush() -->
+<svg aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 0">
+<defs><filter id="egInkRough" x="-5%" y="-60%" width="110%" height="220%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.22" numOctaves="2" seed="11"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="5"></feDisplacementMap></filter>
+<mask id="egInkMask" maskUnits="userSpaceOnUse" x="-4000" y="-4000" width="12000" height="12000"><path ref="{{setInkMask}}" fill="none" stroke="#fff" stroke-linecap="round"></path></mask></defs>
+<path ref="{{setInk}}" fill="#8D3C1C" opacity="0.9" mask="url(#egInkMask)" style="filter: url(#egInkRough)"></path>
+</svg>
+</div>
+</div>
+</div>
+</section>
+
+<div class="over" style="position: relative; z-index: 2">
+<!-- ============ ABOUT ============ -->
+<section id="about" aria-labelledby="about-title" style="background: transparent; pointer-events: {{aboutPE}}; margin-top: -{{pullPx}}px; padding: 128px 0 64px">
+<div class="about-scroll" ref="{{setSec}}" style="position: relative; height: {{aboutH}}">
+<div class="about-sticky" ref="{{setPanel}}" style="position: sticky; top: {{stickTop}}px; max-width: 1400px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
+<div class="about-row" style="display: flex; gap: 72px; align-items: center; opacity: {{ainOp}}; transform: translate3d(0, {{ainY}}px, 0) scale({{ainS}}); transform-origin: 50% 0%">
+
+<div class="about-photo" style="flex: 0 0 auto; width: min(100%, 540px)">
+<div style="position: relative; aspect-ratio: 4 / 5; border-radius: 28px; background: #B8CED0; overflow: hidden">
+<img src="assets/f64dc8dbc3879e767a1ffb2c4f695301.webp" alt="Portrait of Emily Gottlieb smiling" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%">
+</div>
+</div>
+
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; justify-content: center">
+<h2 id="about-title" style="margin: 0 0 32px; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>About me</h2>
+<div class="topic-stage" style="position: relative; height: 330px; overflow: hidden">
+<article class="topic" aria-hidden="{{t0h}}" style="position: absolute; left: 0; right: 0; top: 0; opacity: {{t0o}}; transform: translateY({{t0y}}px)">
+<span style="display: block; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 22px; color: #304345; margin-bottom: 8px">01</span>
+<h3 style="color: #304345; margin: 0 0 16px; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 40px; letter-spacing: -0.015em; font-weight: 500">Who I am</h3>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #304345">I'm Emily Gottlieb, a creative Product Designer based in Denver, Colorado. Growing up on a farm in Brazil made me feel deeply connected to nature, which inspires my designs. Living in three countries and traveling around the world have shaped how I see different perspectives. I bring that curiosity into my work, creating digital experiences that feel intuitive, meaningful, and alive.</p>
+</article>
+<article class="topic" aria-hidden="{{t1h}}" style="position: absolute; left: 0; right: 0; top: 0; opacity: {{t1o}}; transform: translateY({{t1y}}px)">
+<span style="display: block; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 22px; color: #304345; margin-bottom: 8px">02</span>
+<h3 style="color: #304345; margin: 0 0 16px; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 40px; letter-spacing: -0.015em; font-weight: 500">My journey</h3>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #304345">My journey began with a postgraduate degree in IT Management. I discovered my passion for design while working as a Systems Analyst, where I was introduced to information architecture. From creating digital content on YouTube to working across marketing, social media, and branding, as well as designing digital products as a Product Designer for IT providers and a global fintech, each experience has shaped my creative perspective and the way I bring people and technology together.</p>
+</article>
+<article class="topic" aria-hidden="{{t2h}}" style="position: absolute; left: 0; right: 0; top: 0; opacity: {{t2o}}; transform: translateY({{t2y}}px)">
+<span style="display: block; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 22px; color: #304345; margin-bottom: 8px">03</span>
+<h3 style="color: #304345; margin: 0 0 16px; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 40px; letter-spacing: -0.015em; font-weight: 500">What I do</h3>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #304345">With five years of experience in product and visual design, I bring ideas to life through intuitive digital experiences. From branding and product strategy to designing and building websites and applications, I work across the entire creative process. I combine design expertise with AI-driven workflows, UX audits, user research, and A/B testing to create, evaluate, and improve digital products.</p>
+</article>
+</div>
+<div class="about-links" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.linkedin.com/in/emilyagottlieb/" target="_blank" rel="noopener" class="pill" style="background: #8D3C1C; color: #FFFFFF; text-decoration: none; padding: 0 22px; min-height: 48px; border-radius: 999px; font-size: 14px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px">LinkedIn</a>
+<a href="{{resumeHref}}" target="_blank" rel="noopener" download="Emily_Gottlieb_Resume.pdf" class="pill" style="background: #8D3C1C; color: #FFFFFF; text-decoration: none; padding: 0 22px; min-height: 48px; border-radius: 999px; font-size: 14px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; display: inline-flex; align-items: center; gap: 8px">Resume
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"></path><path d="M6 10l6 6 6-6"></path><path d="M5 20h14"></path></svg></a>
+<button type="button" class="copy-email copy-link" onClick="{{copyEmail}}" aria-live="polite">{{copyLabel}}</button>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- tools marquee -->
+<div role="region" aria-label="Tools I use" style="margin-top: 128px; border-top: 1px solid rgba(48,67,69,.16); border-bottom: 1px solid rgba(48,67,69,.16); padding: 64px 0; overflow: hidden">
+<div class="marquee-track" style="display: flex; width: max-content; gap: 0">
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 0">
+<li style="flex: none; padding-right: 112px"><img src="assets/3636ebfd68497067d54f2355adedc3a7.png" alt="Figma" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/f6a09a981959fbcba5a5e89dac1998f8.png" alt="Replit" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/b985d04ebebd4eed47fd02743ef7cfc7.png" alt="Claude" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/c63eb98700ec032111493210551250ad.png" alt="VS Code" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/db93f5e7034417c265f959b7af2aed04.png" alt="Adobe XD" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/950c2630f96f540902c0687387e58ab7.png" alt="Photoshop" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/effb528d2ca0cdf29fee8f66452054ca.png" alt="Illustrator" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/ed8be57036569a3dfe2dd4fe7ce4e10d.png" alt="HubSpot" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/bda2691e35f1c5912c0be9bdd2e8013d.png" alt="WordPress" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+</ul>
+<ul aria-hidden="true" style="list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 0">
+<li style="flex: none; padding-right: 112px"><img src="assets/3636ebfd68497067d54f2355adedc3a7.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/f6a09a981959fbcba5a5e89dac1998f8.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/b985d04ebebd4eed47fd02743ef7cfc7.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/c63eb98700ec032111493210551250ad.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/db93f5e7034417c265f959b7af2aed04.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/950c2630f96f540902c0687387e58ab7.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/effb528d2ca0cdf29fee8f66452054ca.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/ed8be57036569a3dfe2dd4fe7ce4e10d.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+<li style="flex: none; padding-right: 112px"><img src="assets/bda2691e35f1c5912c0be9bdd2e8013d.png" alt="" style="display: block; width: 56px; height: 56px; object-fit: contain"></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- ============ WORK: projects glide across on a curved carousel ============ -->
+<section id="work" class="scene {{sceneCls}}" ref="{{setScene2}}" aria-label="Projects" style="position: relative; background: transparent; height: {{scene2H}}">
+<div class="scene-stage" style="position: sticky; top: 0; height: {{stageH}}; overflow: visible; background: transparent">
+<!-- projects: arrive from the right on a gently curved carousel -->
+<div class="layer layer-work">
+<div style="position: absolute; left: 0; right: 0; top: 64px; display: flex; justify-content: center; opacity: 1">
+<h2 style="margin: 0; width: 100%; max-width: 1400px; padding: 0 40px; box-sizing: border-box; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>Projects</h2>
+</div>
+<div class="track" style="position: absolute; left: 0; top: max(50%, {{trackMin}}); width: 100%; height: 0">
+<sc-for list="{{cards}}" as="card" hint-placeholder-count="4">
+<a class="gcard" href="{{card.href}}" aria-label="{{card.label}}" style="position: absolute; left: 0; top: 0; width: {{cardW}}; margin-top: {{cardMT}}; display: block; text-decoration: none; transform: {{card.tf}}; z-index: {{card.z}}">
+<span class="gcard-floor" aria-hidden="true"></span>
+<span class="gcard-media" style="position: relative; display: block; aspect-ratio: 1580 / 925">
+<img src="{{card.img}}" alt="{{card.alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+</span>
+</a>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ SERVICES: statement pinned on the left fills in word by word while the work scrolls past on the right ============ -->
+<section id="services" class="services" ref="{{setSvc}}" aria-labelledby="services-title" style="position: relative; background: transparent; padding: {{svcPadTop}}px 0 24px">
+<div class="svc-row" style="max-width: 1400px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; display: flex; align-items: flex-start; gap: 80px">
+
+<div class="svc-left" style="position: sticky; top: 160px; flex: 1 1 0; min-width: 0">
+<h2 id="services-title" style="margin: 0 0 28px; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>Services</h2>
+<p class="svc-statement" style="margin: 0; text-wrap: balance; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: 56px; line-height: 1.12; letter-spacing: -0.015em; color: #304345">
+<span class="sr-only">I craft experiences that inspire action through meaningful design, blending creativity, strategy, and functionality.</span><sc-for list="{{svcWords}}" as="w" hint-placeholder-count="16"><span aria-hidden="true" style="opacity: {{w.op}}; transition: opacity .25s linear">{{w.t}} </span></sc-for>
+</p>
+</div>
+
+<div class="svc-right" style="flex: 0 0 46%; min-width: 0; display: flex; flex-direction: column; gap: 72px">
+<sc-for list="{{svcItems}}" as="it" hint-placeholder-count="3">
+<article class="svc-item" style="display: flex; flex-direction: column; gap: 18px">
+<div style="position: relative; aspect-ratio: 3 / 2; border-radius: 20px; overflow: hidden; background: #C9D6E1; box-shadow: 0 2px 3px rgba(20,40,40,.08), 0 24px 40px rgba(28,59,58,.14)">
+<img src="{{it.img}}" alt="{{it.alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{it.pos}}">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1; color: #304345">{{it.title}}</h3>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #304345">{{it.text}}</p>
+</div>
+</article>
+</sc-for>
+</div>
+
+</div>
+</section>
+
+<!-- ============ TESTIMONIALS: white quote cards glide across on the same curved track as the projects ============ -->
+<section id="testimonials" class="tcar {{tCls}}" ref="{{setTesti}}" aria-labelledby="testimonials-title" style="position: relative; background: transparent; height: {{tstackH}}">
+<div class="tcar-stage" style="position: sticky; top: 0; height: {{tstageH}}; overflow: hidden">
+<div class="tcar-head" style="position: absolute; left: 0; right: 0; top: 118px; display: flex; justify-content: center">
+<h2 id="testimonials-title" style="margin: 0; width: 100%; max-width: 1400px; padding: 0 40px; box-sizing: border-box; display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8D3C1C"><span aria-hidden="true" style="flex: none; width: 56px; height: 1.5px; background: currentColor"></span>Testimonials</h2>
+</div>
+<div class="tcar-track" style="position: absolute; left: 0; top: max(50%, 352px); width: 100%; height: 0">
+<sc-for list="{{testis}}" as="t" hint-placeholder-count="4">
+<figure class="tcard" style="position: absolute; left: 0; top: 0; width: 760px; margin: -140px 0 0; box-sizing: border-box; padding: 24px 36px 32px; border-radius: 32px; display: flex; flex-direction: column; gap: 18px; transform: {{t.tf}}; z-index: {{t.z}}">
+<figcaption style="display: flex; align-items: flex-end; gap: 24px">
+<span class="tphoto" aria-hidden="true" style="flex: none; width: 128px; height: 128px; margin-top: -108px; border-radius: 50%; border: none; box-sizing: border-box; background: #D6E1EA; display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: 0 14px 30px rgba(32,55,70,.18); font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 40px; font-weight: 500; color: #304345"><img src="{{t.img}}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: {{t.pos}}"></span>
+<span style="display: flex; flex-direction: column; gap: 6px; padding-bottom: 6px; min-width: 0">
+<span style="font-family: 'Roca Two', 'Fraunces', Georgia, serif; font-size: 30px; font-weight: 500; line-height: 1.1; color: #304345">{{t.name}}</span>
+<span style="font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #8D3C1C">{{t.role}}</span>
+</span>
+</figcaption>
+<blockquote style="margin: 0"><p style="margin: 0; font-size: 20px; line-height: 1.6; color: #304345">“{{t.quote}}”</p></blockquote>
+</figure>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact-pull" aria-labelledby="contact-title" style="position: relative; background: transparent; color: #304345; margin-top: calc(340px - 50vh)">
+<div style="max-width: 1400px; margin: 0 auto; padding: 0 40px 160px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+
+<div class="dome" ref="{{setDome}}" style="position: relative; width: 100vw; margin-left: calc(50% - 50vw); height: 38vw; overflow: hidden; margin-bottom: -160px; container-type: inline-size">
+<div class="orbit" aria-hidden="true" style="position: absolute; left: {{oL}}cqw; top: {{oT}}cqw; width: {{oW}}cqw; height: {{oH}}cqw; border-radius: 50%; background: #B8CED0"></div>
+<h2 id="contact-title" class="sr-only"><span style="white-space: nowrap">Let’s see how I</span> <span style="display: inline-block; white-space: nowrap">can help you</span></h2>
+<svg class="orbit-title" viewBox="0 0 1000 440" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 44cqw; overflow: visible; opacity: {{domeTxt}}; transform: translateY({{domeTY}}px)">
+<path id="contactArc" d="M-68.5,320.5 A605,342 0 0 1 1068.5,320.5" fill="none"></path>
+<text font-family="Roca Two, Fraunces, Georgia, serif" font-weight="500" font-size="76" letter-spacing="1" fill="#304345"><textPath href="#contactArc" startOffset="50%" text-anchor="middle">Let’s see how I can help you</textPath></text>
+</svg>
+<a class="bubble" href="mailto:emilyagottlieb@gmail.com?subject=Project%20inquiry%3A%20Product%20Design" style="left: 38.9%; top: 22.00cqw; width: 10.35%; opacity: {{domeTxt}}; visibility: {{domeVis}}; margin-top: {{domeTY}}px"><span class="bubble-in b1">Product Design<span class="bubble-ink" aria-hidden="true">Product Design</span></span></a>
+<a class="bubble" href="mailto:emilyagottlieb@gmail.com?subject=Project%20inquiry%3A%20UI%2FUX%20Design" style="left: 54.2%; top: 21.44cqw; width: 9.45%; opacity: {{domeTxt}}; visibility: {{domeVis}}; margin-top: {{domeTY}}px"><span class="bubble-in b2">UI/UX Design<span class="bubble-ink" aria-hidden="true">UI/UX Design</span></span></a>
+<a class="bubble" href="mailto:emilyagottlieb@gmail.com?subject=Project%20inquiry%3A%20User%20Research" style="left: 72.2%; top: 25.55cqw; width: 8.10%; opacity: {{domeTxt}}; visibility: {{domeVis}}; margin-top: {{domeTY}}px"><span class="bubble-in b3">User Research<span class="bubble-ink" aria-hidden="true">User Research</span></span></a>
+<a class="bubble" href="mailto:emilyagottlieb@gmail.com?subject=Project%20inquiry%3A%20Branding" style="left: 45.1%; top: 31.40cqw; width: 9.00%; opacity: {{domeTxt}}; visibility: {{domeVis}}; margin-top: {{domeTY}}px"><span class="bubble-in b4">Branding<span class="bubble-ink" aria-hidden="true">Branding</span></span></a>
+<a class="bubble" href="mailto:emilyagottlieb@gmail.com?subject=Project%20inquiry%3A%20Visual%20Design" style="left: 26.4%; top: 29.00cqw; width: 8.55%; opacity: {{domeTxt}}; visibility: {{domeVis}}; margin-top: {{domeTY}}px"><span class="bubble-in b5">Visual Design<span class="bubble-ink" aria-hidden="true">Visual Design</span></span></a>
+<a class="bubble" href="mailto:emilyagottlieb@gmail.com?subject=Project%20inquiry%3A%20UX%20Audit" style="left: 61.8%; top: 31.20cqw; width: 9.00%; opacity: {{domeTxt}}; visibility: {{domeVis}}; margin-top: {{domeTY}}px"><span class="bubble-in b6">UX Audit<span class="bubble-ink" aria-hidden="true">UX Audit</span></span></a>
+</div>
+</div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" style="background: transparent; color: #304345; border-top: 1px solid rgba(48,67,69,.16)">
+<div class="foot-row" style="max-width: 1400px; margin: 0 auto; padding: 32px 40px; box-sizing: border-box; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; font-size: 15px">
+<div style="display: flex; align-items: center; justify-self: start">
+<a href="#top" onClick="{{goTop}}" aria-label="Emily Gottlieb, back to top" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none"><img src="assets/786aa02ede58df040e37c525d3a37194.png" alt="Emily Gottlieb" style="display: block; height: 32px; width: auto"></a>
+</div>
+<span style="justify-self: center; text-align: center">© 2026 Emily Gottlieb</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 20px; justify-self: end">
+<a href="https://www.linkedin.com/in/emilyagottlieb/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px"><img src="assets/545be6250857785c0282f58df144b987.png" alt="" style="display: block; width: 30px; height: 30px; border-radius: 6px"></a>
+<a href="https://www.instagram.com/uxdesignart" target="_blank" rel="noopener" aria-label="Instagram @uxdesignart" class="social" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px"><img src="assets/ab5304951e911143559a4b717d381bac.png" alt="" style="display: block; width: 30px; height: 30px; border-radius: 8px"></a>
+<button type="button" class="copy-email copy-link" onClick="{{copyEmail}}" aria-live="polite">{{copyLabel}}</button>
+</div>
+</div>
+</footer>
+
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props='{"$preview":{"width":1440,"height":3970}}'>
+// Home page. The nav, phone menu and "Copy email" button come from egPage() in site.js.
+class Component extends egPage(DCLogic) {
+  // phones: the nav gets its solid background sooner here than on the case studies
+  get navSolidAt() { return 40; }
+
+  componentDidMount() {
+    super.componentDidMount();
+    const fontsReady = document.fonts ? document.fonts.ready : Promise.resolve();
+    fontsReady.then(() => {
+      this.fitHero();
+      // the hand-painted line under "design" draws itself in shortly after the page appears
+      this._brushT0 = setTimeout(() => this.startBrush(), 900);
+    });
+    this._onScroll = () => {
+      if (this._raf) return;
+      this._raf = requestAnimationFrame(() => { this._raf = null; this.measure(); if (this._inkDone) this.layoutInk(1); });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true, capture: true });
+    window.addEventListener('resize', this._onScroll);
+    this.measure();
+    // arriving from a project page's nav (or a #section link): jump to the section that was clicked there
+    let goto = '';
+    try { goto = sessionStorage.getItem('eg-goto') || ''; sessionStorage.removeItem('eg-goto'); } catch (e) {}
+    if (!goto) { const h = window.location.hash.replace('#', ''); if (['work', 'about', 'services', 'contact'].includes(h)) goto = h; }
+    if (goto) {
+      setTimeout(() => {
+        this.measure();
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          this.measure();
+          const go = { work: this.goWork, about: this.goAbout, services: this.goServices, contact: this.goContact }[goto];
+          if (go) setTimeout(() => go(null), 60);
+        }));
+      }, 450);
+    }
+  }
+
+  componentWillUnmount() {
+    super.componentWillUnmount();
+    clearTimeout(this._brushT0);
+    if (this._brushRaf) cancelAnimationFrame(this._brushRaf);
+    if (this._raf) cancelAnimationFrame(this._raf);
+    window.removeEventListener('scroll', this._onScroll, { capture: true });
+    window.removeEventListener('resize', this._onScroll);
+  }
+
+  componentDidUpdate() {
+    this.fitHero();
+  }
+
+  // ---------- element refs ----------
+  setScene = (el) => { this._scene = el; };
+  setScene2 = (el) => { this._scene2 = el; };
+  setHero = (el) => { this._hero = el; };
+  setL1 = (el) => { this._l1 = el; };
+  setL2 = (el) => { this._l2 = el; };
+  setDw = (el) => { this._dw = el; };
+  setInk = (el) => { this._ink = el; };
+  setInkMask = (el) => { this._inkMask = el; };
+  setSec = (el) => { this._sec = el; };
+  setPanel = (el) => { this._panel = el; };
+  setSvc = (el) => { this._svc = el; };
+  setTesti = (el) => { this._testi = el; };
+  setDome = (el) => { this._dome = el; };
+
+  // the scroll scenes run only on desktop-sized screens, and not for people who prefer reduced motion
+  isLive() {
+    const vh = window.innerHeight;
+    return vh <= 1400 && vh >= 480 && window.innerWidth > 820 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  // ---------- hand-painted underline under "design" ----------
+  // geometry of the painted line, in the hero container's own (unscaled) pixels
+  inkGeom() {
+    const w = this._dw, ink = this._ink;
+    if (!w || !ink) return null;
+    const cont = ink.ownerSVGElement && ink.ownerSVGElement.parentElement;
+    if (!cont) return null;
+    const cr = cont.getBoundingClientRect(), r = w.getBoundingClientRect();
+    const s = cr.width / (cont.offsetWidth || 1) || 1;
+    const F = parseFloat(window.getComputedStyle(w).fontSize) || 100;
+    const L = (r.left - cr.left) / s, R = (r.right - cr.left) / s;
+    const base = (r.bottom - cr.top) / s - 0.27 * F;           // text baseline
+    const x0 = L - 0.05 * F, x3 = R + 0.04 * F;
+    const y0 = base + 0.17 * F, y3 = base + 0.09 * F;          // a hand-drawn line drifts up a touch
+    const c1 = [x0 + (x3 - x0) * 0.32, y0 + 0.05 * F], c2 = [x0 + (x3 - x0) * 0.7, y3 - 0.02 * F];
+    const pt = (t) => {
+      const u = 1 - t;
+      return [u*u*u*x0 + 3*u*u*t*c1[0] + 3*u*t*t*c2[0] + t*t*t*x3, u*u*u*y0 + 3*u*u*t*c1[1] + 3*u*t*t*c2[1] + t*t*t*y3];
+    };
+    const N = 90, pts = [];
+    for (let i = 0; i <= N; i++) pts.push(pt(i / N));
+    const Wm = 0.11 * F;
+    // brush pressure: soft landing, full belly, dry tapering lift at the end
+    const width = (t) => Wm * (0.3 + 0.7 * Math.pow(Math.sin(Math.PI * Math.min(1, t * 1.15)), 0.45)) * (1 + 0.06 * Math.sin(t * 17));
+    const up = [], dn = [];
+    for (let i = 0; i <= N; i++) {
+      const a = pts[Math.max(0, i - 1)], b = pts[Math.min(N, i + 1)];
+      let nx = -(b[1] - a[1]), ny = b[0] - a[0]; const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
+      const hw = width(i / N) / 2;
+      up.push((pts[i][0] + nx * hw).toFixed(1) + ' ' + (pts[i][1] + ny * hw).toFixed(1));
+      dn.push((pts[i][0] - nx * hw).toFixed(1) + ' ' + (pts[i][1] - ny * hw).toFixed(1));
+    }
+    const shape = 'M' + up.join(' L') + ' L' + dn.reverse().join(' L') + ' Z';
+    const center = 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L');
+    return { Wm, shape, center };
+  }
+
+  // draw the line shape and reveal `progress` (0..1) of it through the mask
+  layoutInk(progress) {
+    const g = this.inkGeom();
+    if (!g) return null;
+    this._ink.setAttribute('d', g.shape);
+    const m = this._inkMask;
+    m.setAttribute('d', g.center);
+    m.setAttribute('stroke-width', (g.Wm * 2.4).toFixed(1));
+    const len = m.getTotalLength();
+    m.style.strokeDasharray = len + ' ' + (len + 10);
+    m.style.strokeDashoffset = String(len * (1 - progress));
+    return len;
+  }
+
+  // the line draws itself in, left to right
+  startBrush() {
+    const len = this.layoutInk(0);
+    if (len == null) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || window.scrollY > 40) { this.layoutInk(1); this._inkDone = true; return; }
+    const m = this._inkMask, T = 1600;
+    const ease = (t) => t * t * t * (t * (6 * t - 15) + 10);
+    const t0 = performance.now();
+    const step = (now) => {
+      const e = Math.min(1, (now - t0) / T);
+      m.style.strokeDashoffset = String(len * (1 - ease(e)));
+      if (e >= 1) { this._inkDone = true; this._brushRaf = null; return; }
+      this._brushRaf = requestAnimationFrame(step);
+    };
+    this._brushRaf = requestAnimationFrame(step);
+  }
+
+  // size the headline so its lines fill the available width
+  fitHero() {
+    const h = this._hero, l1 = this._l1, l2 = this._l2;
+    if (!h || !l1 || !h.parentElement) return;
+    const st = this.state;
+    if (window.innerWidth <= 820) {
+      // phones: one size for every line, the largest that lets the longest line fill the width
+      const W = h.clientWidth, ml = [...h.querySelectorAll('.ml')];
+      if (!W || ml.length !== 4) return;
+      const cur = st.mf || [44, 44, 44, 44];
+      const fits = ml.map((el, i) => { const w = el.getBoundingClientRect().width; return w ? cur[i] * W / w : 999; });
+      const one = Math.floor(Math.min(...fits) * 10) / 10;
+      const next = ml.map(() => one);
+      if (next.some((v, i) => Math.abs(v - cur[i]) > 0.3)) this.setState({ mf: next });
+      return;
+    }
+    const k = st.sLive ? 1.22 : 1;
+    const box = h.parentElement.clientWidth - 80;
+    const fs = parseFloat(window.getComputedStyle(h).fontSize) || 100;
+    const w = Math.max(l1.offsetWidth, l2 ? l2.offsetWidth : 0);
+    if (!box || !w) return;
+    const fit = Math.round(fs * (box * k) / w * 10) / 10;
+    const bw = Math.round(box * k);
+    if (Math.abs(fit - (st.hFit || 0)) > 0.4 || bw !== st.hBox) this.setState({ hFit: fit, hBox: bw });
+  }
+
+  // ---------- scroll measurements (each stores only what changed) ----------
+  measure() {
+    this.measureScene();
+    this.measureDome();
+    this.measureTesti();
+    this.fitHero();
+    this.measureSvc();
+    this.measureAbout();
+  }
+
+  // hero + projects scenes
+  measureScene() {
+    const el1 = this._scene, el2 = this._scene2;
+    const vh = window.innerHeight, vw = window.innerWidth;
+    const st = this.state;
+    const cl = (x) => Math.min(1, Math.max(0, x));
+    let next;
+    if (this.isLive() && el1 && el2) {
+      // projects: the pinned stretch lasts exactly until the last project reaches the middle of the screen
+      const cgW = 860, cgS = Math.round(cgW * 1340 / 1580) + Math.round(Math.min(32, Math.max(12, vw * 0.016)));
+      const dMove = Math.round(3 * cgS * vh / (vw / 2 + cgS / 2));
+      const d1 = Math.round(vh * 1.6), d2 = dMove;
+      const p1 = cl(-el1.getBoundingClientRect().top / d1);
+      // projects start gliding in as soon as the section enters from below, and keep going after the stage lets go
+      const p2 = Math.max(0, Math.min((dMove + 2 * vh) / (dMove + vh), (vh - el2.getBoundingClientRect().top) / (dMove + vh)));
+      next = { sLive: true, sVh: vh, sVw: vw, sD1: d1, sD2: d2, sMove: dMove, sp1: Math.round(p1 * 1000) / 1000, sp2: Math.round(p2 * 1000) / 1000 };
+    } else {
+      next = { sLive: false, sVh: 0, sVw: vw, sD1: 0, sD2: 0, sp1: 1, sp2: 1 };
+    }
+    if (Object.keys(next).some((k) => next[k] !== st[k])) this.setState(next);
+  }
+
+  // about: the block glides in, pins, and its three topics take turns
+  measureAbout() {
+    const wrap = this._sec, panel = this._panel;
+    if (!wrap || !panel) return;
+    const vh = window.innerHeight;
+    const doc = document.scrollingElement || document.documentElement;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const pinned = doc.scrollHeight > vh + 4 && vh <= 1400 && window.innerWidth > 820 && !reduce;
+    const st = this.state;
+    const next = { pinned: pinned, step: 0, top: 0 };
+    if (pinned) {
+      const ph = panel.offsetHeight;
+      const top = Math.max(24, Math.round((vh - ph) / 2));
+      // about one wheel scroll per topic: each topic rises from below, settles, then leaves upward as the next arrives
+      const range = 2 * 260;
+      const scrolled = top - wrap.getBoundingClientRect().top;
+      // the block pins before it appears, so its entrance is the only thing moving
+      const E = Math.round((st.sD1 || Math.round(vh * 1.6)) * 0.7);
+      next.top = top;
+      next.range = range;
+      next.E = E;
+      next.ein = Math.round(Math.min(1, Math.max(0, scrolled / (E * 0.9))) * 1000) / 1000;
+      next.eVis = scrolled > -1;
+      next.step = Math.round(Math.min(2, Math.max(0, ((scrolled - E) / range) * 2)) * 100) / 100;
+    }
+    if (['pinned', 'step', 'top', 'range', 'E', 'ein', 'eVis'].some((k) => next[k] !== st[k])) this.setState(next);
+  }
+
+  // services: the statement fills in word by word
+  measureSvc() {
+    const el = this._svc;
+    if (!el) return;
+    const vh = window.innerHeight;
+    const st = this.state;
+    let next;
+    if (this.isLive()) {
+      const r = el.getBoundingClientRect();
+      const tp = Math.min(1, Math.max(0, (vh * 0.7 - r.top) / Math.max(1, r.height - vh * 0.5)));
+      next = { svLive: true, svT: Math.round(tp * 400) / 400 };
+    } else {
+      next = { svLive: false, svT: 1 };
+    }
+    if (next.svLive !== st.svLive || next.svT !== st.svT) this.setState(next);
+  }
+
+  // testimonials: same as the projects — cards glide in as the section enters, the first is centred when it pins,
+  // the page lets go once the last one is centred, and the cards keep gliding left as it scrolls away
+  measureTesti() {
+    const el = this._testi;
+    if (!el) return;
+    const vh = window.innerHeight;
+    const st = this.state;
+    let next;
+    if (this.isLive()) {
+      const vw = window.innerWidth;
+      const D = Math.round(3 * 840 * vh / (vw / 2 + 420));
+      const raw = (vh - el.getBoundingClientRect().top) / (D + vh);
+      const tt = Math.round(Math.max(0, Math.min((D + 2 * vh) / (D + vh), raw)) * 1000) / 1000;
+      next = { tLive: true, tt: tt, tStep: D, tVh: vh };
+    } else {
+      next = { tLive: false, tt: 0.5, tStep: 0, tVh: 0 };
+    }
+    if (['tLive', 'tt', 'tStep', 'tVh'].some((k) => next[k] !== st[k])) this.setState(next);
+  }
+
+  // contact: the small ball grows into the full-width dome as it scrolls up into view; it starts the moment the
+  // testimonials let go and grows from its top edge, which stays below the last testimonial card
+  measureDome() {
+    const el = this._dome;
+    if (!el) return;
+    const vh = window.innerHeight;
+    let cp = 1;
+    if (this.isLive()) cp = Math.round(Math.max(0, Math.min(1, (vh / 2 + 340 - el.getBoundingClientRect().top) / (vh * 0.55))) * 500) / 500;
+    if (cp !== this.state.cp) this.setState({ cp: cp });
+  }
+
+  // ---------- nav links: smooth-scroll to each section ----------
+  // phones (and any layout without the scroll scenes): land with the section's heading just under the nav bar
+  toEyebrow(e, sel) {
+    const el = document.querySelector(sel);
+    if (!el) return;
+    e?.preventDefault();
+    const navH = document.querySelector('.site-nav')?.getBoundingClientRect().height ?? 80;
+    const y = el.getBoundingClientRect().top + window.scrollY - navH - 24;
+    window.scrollTo({ top: Math.max(0, Math.round(y)), behavior: 'smooth' });
+  }
+
+  goTop = (e) => {
+    e?.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // land where the first two projects sit side by side, centred on the page
+  goWork = (e) => {
+    const st = this.state, el2 = this._scene2;
+    if (window.innerWidth <= 820 || !st.sLive) { this.toEyebrow(e, '#work h2'); return; }
+    if (!el2) return;
+    e?.preventDefault();
+    const vw = st.sVw || window.innerWidth, vh = st.sVh || window.innerHeight;
+    const cgW = 860, cgS = Math.round(cgW * 1340 / 1580) + Math.round(Math.min(32, Math.max(12, vw * 0.016)));
+    const k = (vw / 2 + cgS / 2) / vh;
+    const sIn = (vw + cgS / 2 - (vw / 2 - cgS / 2)) / k - vh;
+    const top = el2.getBoundingClientRect().top + window.scrollY + Math.max(0, Math.min(st.sMove || st.sD2, sIn));
+    window.scrollTo({ top: Math.round(top), behavior: 'smooth' });
+  };
+
+  // land when the about block has fully arrived and shows its first topic
+  goAbout = (e) => {
+    if (window.innerWidth <= 820) { this.toEyebrow(e, '#about-title'); return; }
+    const wrap = this._sec, st = this.state;
+    if (!wrap || !st.pinned) return;
+    e?.preventDefault();
+    const target = window.scrollY + wrap.getBoundingClientRect().top - (st.top || 0) + (st.E || 0);
+    window.scrollTo({ top: Math.round(target), behavior: 'smooth' });
+  };
+
+  goServices = (e) => {
+    if (window.innerWidth <= 820) { this.toEyebrow(e, '#services-title'); return; }
+    const el = this._svc;
+    if (!el) return;
+    e?.preventDefault();
+    window.scrollTo({ top: Math.round(el.getBoundingClientRect().top + window.scrollY), behavior: 'smooth' });
+  };
+
+  // the contact section is the last thing on the page: land at the bottom so the dome is fully open
+  goContact = (e) => {
+    e?.preventDefault();
+    const doc = document.scrollingElement || document.documentElement;
+    window.scrollTo({ top: doc.scrollHeight - window.innerHeight, behavior: 'smooth' });
+  };
+
+  // ---------- render ----------
+  renderVals() {
+    const st = this.state;
+    const live = !!st.sLive;
+    const sp1 = live ? (st.sp1 || 0) : 1;
+    const sp2 = live ? (st.sp2 || 0) : 1;
+    const VH = st.sVh || 800, VW = st.sVw || 1440;
+    const ph = this._panel ? this._panel.offsetHeight : 0;
+    const clamp = (x) => Math.min(1, Math.max(0, x));
+    const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+    const easeIO = (x) => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+    const r3 = (x) => Math.round(x * 1000) / 1000;
+    const cp = st.cp ?? 1;
+
+    // hero: the sentence drifts down, grows and fades as you scroll
+    const a1 = easeIO(clamp(sp1 / 0.85));
+    const headSize = this.props.headSize ?? 100;
+
+    // projects: one rigid curved track; cards keep their spacing, enter on the right and leave on the left.
+    // The first project is centred when the stage pins, the last one when it lets go.
+    const cgW = 860, cgS = Math.round(cgW * 1340 / 1580) + Math.round(Math.min(32, Math.max(12, VW * 0.016)));
+    const curve = 0.00011;
+    const travel = ((st.sMove || VH * 2.4) + VH) * (VW / 2 + cgS / 2) / VH;
+    const projects = [
+      { name: 'Appogee - Apple Partner', type: 'Website Redesign', href: 'appogee.html', img: 'assets/2b286b4dc2257b7db8e180e69f1cb5df.png', alt: 'Appogee website on a laptop' },
+      { name: 'TD SYNNEX - Digital Bridge', type: 'Integration and AI System Design', href: 'td-synnex.html', img: 'assets/96c54f396b948f41009df7490199f7a6.png', alt: 'TD SYNNEX AI Agent Bridge on a laptop' },
+      { name: 'Isabela Kisi', type: 'Branding and Website Design', href: 'kisi.html', img: 'assets/16a3e554ab5dc2aaf1d1fabbc9444f62.png', alt: 'Isabela Kisi Architecture website on a laptop' },
+      { name: 'Wise - Fintech', type: 'Workflow Redesign', href: 'wise.html', img: 'assets/52797f2ddec4738572a55ca7591837cf.png', alt: 'Wise LATAMEA verification updates screen on a tablet' }
+    ];
+    const cards = projects.map((pr, i) => {
+      const x = VW + cgS / 2 + i * cgS - Math.max(0, sp2) * travel;
+      const dx = x - VW / 2;
+      return {
+        ...pr,
+        label: pr.name + ', ' + pr.type + ': learn more',
+        z: 100 - Math.round(Math.abs(dx) / 10),
+        // whole pixels, no tilt or scale: the images are drawn 1:1 so they stay crisp while moving
+        tf: live ? 'translate(' + Math.round(x - cgW / 2) + 'px, ' + Math.round(curve * dx * dx) + 'px)' : 'none'
+      };
+    });
+
+    // services: words fill in one after another
+    const svT = st.svLive ? (st.svT || 0) : 1;
+    const words = 'I craft experiences that inspire action through meaningful design, blending creativity, strategy, and functionality.'.split(' ');
+    const svcWords = words.map((t, i) => ({ t: t, op: st.svLive ? r3(0.2 + 0.8 * clamp(svT * words.length * 1.15 - i)) : 1 }));
+    const svcItems = [
+      { title: 'Branding', text: 'Visuals that tell your story', img: 'assets/4e26e1ad9abc5ce9bf47506afc6a8443.jpg', alt: 'Gaia Natural Cosmetics business card on green marble beside eucalyptus leaves', pos: '58% 50%' },
+      { title: 'Websites', text: 'Designed to convert and inspire action', img: 'assets/c68036eec4f2aacde8aa408e4c42f065.jpg', alt: 'Isabela Kisi Architecture website open on a laptop resting on a leather sofa', pos: '50% 50%' },
+      { title: 'App', text: 'Built for seamless interaction', img: 'assets/5fe2367da1926e107f70937c8f0fc420.jpg', alt: 'Sustainability app on a pink phone leaning against a wall', pos: '50% 50%' }
+    ];
+
+    // testimonials: white cards on the same curved track as the projects
+    const quotes = [
+      { quote: 'Emily consistently performed at a high level across large, cross-functional projects. She demonstrated strong judgment in translating complex requirements into clear user flows, thoughtful interface designs, and practical implementation-ready artifacts. Her work improved usability, reduced ambiguity for team members, and helped teams move faster with fewer revisions.', name: 'Chris McGovern', img: 'assets/18434db070762fb627deeac27f45d639.jpg', pos: '50% 40%', role: 'CEO at PRESHai' },
+      { quote: 'Emily brings a rare combination of diligence, assertiveness, and thoughtfulness to everything she does. She has this remarkable ability to not only see the big picture but also connect all the details in a way that makes a project come alive.', name: 'Barry Klipp', img: 'assets/4c37a7f2be6bb534c46ac716caba0062.jpg', pos: '50% 35%', role: 'Former Creative Director at PRESHai' },
+      { quote: 'Emily’s great attention to detail, organization, and creative ideas show in everything she does. She’s also done a fantastic job making our customers’ experience better in the product specialist project. It’s an honor to work with such a talented and dedicated person who always does her best.', name: 'Jaqueline Coelho', img: 'assets/244d624126394bbdfe445729f47e4fd4.jpg', pos: '50% 30%', role: 'Business Intelligence Specialist at Wise' },
+      { quote: 'I couldn’t be happier with Emily’s design work on my architectural brand. She perfectly captured the essence of my work, creating a visual identity that is both sophisticated and memorable. Her attention to detail, creativity, and professionalism made the entire process seamless. I highly recommend her to anyone looking for a talented and dedicated brand designer!', name: 'Isabela Kisi', img: 'assets/612b94828a03fbd33defa53918ca2bb8.jpg', pos: '50% 30%', role: 'Client & Architect' }
+    ];
+    const tl = !!st.tLive, tt = tl ? (st.tt || 0) : 0.5;
+    const tgap = 840, tVh = st.tVh || VH, ttravel = ((st.tStep || VH * 2.4) + tVh) * (VW / 2 + 420) / tVh;
+    // after the section lets go, the cards slide out faster and stop dipping along the curve,
+    // so they clear the screen above the rising contact ball instead of dropping onto it
+    const te = tt <= 1 ? tt : 1 + (tt - 1) * 2.5;
+    const testis = quotes.map((q, i) => {
+      const x = VW + 420 + i * tgap - te * ttravel;
+      const dx = x - VW / 2;
+      const dxRel = (i - 3) * tgap;
+      const dy = tt <= 1 ? dx * dx : Math.min(dx * dx, dxRel * dxRel);
+      return { ...q, z: 100 - Math.round(Math.abs(dx) / 10), tf: tl ? 'translate(' + Math.round(x - 380) + 'px, ' + Math.round(curve * dy) + 'px)' : 'none' };
+    });
+
+    // contact: a small ball grows and stretches into the wide dome; the text fades in once it has landed
+    const de = easeIO(cp), oW = 12 + (140 - 12) * de, oH = 12 + (87.5 - 12) * de;
+
+    const v = {
+      ...super.renderVals(),
+      setScene: this.setScene, setScene2: this.setScene2, setHero: this.setHero, setL1: this.setL1, setL2: this.setL2,
+      setDw: this.setDw, setInk: this.setInk, setInkMask: this.setInkMask, setSec: this.setSec, setPanel: this.setPanel,
+      setSvc: this.setSvc, setTesti: this.setTesti, setDome: this.setDome,
+      goTop: this.goTop, goWork: this.goWork, goAbout: this.goAbout, goServices: this.goServices, goContact: this.goContact,
+
+      // hero
+      sceneCls: live ? 'live' : 'flat',
+      sceneH: live ? (VH + st.sD1) + 'px' : 'auto',
+      scene2H: live ? (VH + st.sD2) + 'px' : 'auto',
+      stageH: live ? VH + 'px' : 'auto',
+      heroOp: r3(1 - easeIO(clamp((sp1 - 0.3) / 0.45))),
+      heroY: Math.round(a1 * VH * 0.65),
+      // the line is drawn at its largest size and shown scaled down, so growing never blurs it
+      heroS: live ? (1 + 0.22 * a1) / 1.22 : 1,
+      // the headline is centred on the page so it grows straight toward you instead of drifting right
+      headML: live && st.hBox ? -Math.round((st.hBox - st.hBox / 1.22) / 2) : 0,
+      headW: st.hBox || (live ? Math.round(1280 * 1.22) : 1280),
+      headBig: st.hFit || (live ? Math.round(headSize * 1.22) : headSize),
+      mf0: (st.mf || [44, 44, 44, 44])[0] + 'px',
+      mf1: (st.mf || [44, 44, 44, 44])[1] + 'px',
+      mf2: (st.mf || [44, 44, 44, 44])[2] + 'px',
+      mf3: (st.mf || [44, 44, 44, 44])[3] + 'px',
+
+      // about: pulled up so it pins about a third of the way through the hero scroll
+      pullPx: live && st.pinned && st.top ? Math.round(VH + 0.7 * (st.sD1 || VH * 1.6) + 128 - st.top) : 0,
+      aboutH: st.pinned ? (ph + st.range + (st.E || 0)) + 'px' : 'auto',
+      stickTop: st.pinned ? st.top : 0,
+      ainOp: live && st.pinned ? (st.eVis ? 1 : 0) : 1,
+      // the block is pulled up over the hero; let clicks pass through to the nav until it has arrived
+      aboutPE: live && st.pinned && (st.ein || 0) < 0.6 ? 'none' : 'auto',
+      // it starts just above the screen (its bottom peeking in), then glides down and grows into place
+      ainY: live && st.pinned ? Math.round((1 - easeOut(st.ein || 0)) * (-(ph || 560) - 80 - (st.top || 0))) : 0,
+      ainS: live && st.pinned ? r3(0.6 + 0.4 * easeOut(st.ein || 0)) : 1,
+      // a full address, so the PDF opens in a new tab
+      resumeHref: new URL('assets/Emily_Gottlieb_Resume.pdf', document.baseURI).href,
+
+      // projects
+      cards: cards,
+      cardW: cgW + 'px',
+      cardMT: '-252px',
+      trackMin: '368px',
+
+      // services: space from the last project to "Services" matches the space from the tools icons to "Projects" (~193px)
+      svcPadTop: live ? Math.max(24, Math.round(193 - VH + Math.max(VH / 2, 368) + 356)) : (window.innerWidth <= 820 ? 32 : 129),
+      svcWords: svcWords,
+      svcItems: svcItems,
+
+      // testimonials
+      testis: testis,
+      tCls: tl ? 'live' : 'flat',
+      tstackH: tl ? (st.tVh + st.tStep) + 'px' : 'auto',
+      tstageH: tl ? st.tVh + 'px' : 'auto',
+
+      // contact
+      oW: r3(oW), oH: r3(oH), oL: r3((100 - oW) / 2), oT: 0,
+      domeTxt: r3(clamp((cp - 0.6) / 0.3)),
+      domeTY: Math.round(120 * (1 - easeOut(clamp((cp - 0.6) / 0.4)))),
+      domeVis: cp > 0.6 ? 'visible' : 'hidden'
+    };
+    // about topics: stacked one full text-area apart, like a list sliding up, so two never share the same space
+    for (let i = 0; i < 3; i++) {
+      const u = st.pinned ? (st.step || 0) - i : (i === 0 ? 0 : 1);
+      const a = Math.min(1, Math.abs(u));
+      v['t' + i + 'o'] = Math.round((1 - Math.min(1, a * 1.15)) * 1000) / 1000;
+      v['t' + i + 'y'] = Math.round(-u * 340);
+      v['t' + i + 'h'] = Math.abs(u) < 0.5 ? 'false' : 'true';
+    }
+    return v;
+  }
+}
+</script>
+</body></html>
